@@ -207,5 +207,6 @@ O serviço sobe em `http://localhost:8080`.
 
 - [x] Endpoint user (`GET /users/me`)
 - [x] Recover password
-- [ ] Refresh token
+- [x] Refresh token
 - [x] recover password via e-mail
+- [ ] cache
